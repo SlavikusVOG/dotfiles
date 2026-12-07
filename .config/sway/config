@@ -250,3 +250,4 @@ include /etc/sway/config.d/*
 # execute apps
 exec swaylock -f
 exec fcitx5 -d
+exec ~/.config/sway/pia-autostart.sh
